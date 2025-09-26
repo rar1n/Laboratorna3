@@ -1,0 +1,16 @@
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\bin\Debug\net8.0-windows\laboratorna3(2).exe
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\bin\Debug\net8.0-windows\laboratorna3(2).deps.json
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\bin\Debug\net8.0-windows\laboratorna3(2).runtimeconfig.json
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\bin\Debug\net8.0-windows\laboratorna3(2).dll
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\bin\Debug\net8.0-windows\laboratorna3(2).pdb
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3_2_.frmMass.resources
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).csproj.GenerateResource.cache
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).AssemblyInfoInputs.cache
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).AssemblyInfo.cs
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).csproj.CoreCompileInputs.cache
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).dll
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\refint\laboratorna3(2).dll
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).pdb
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\laboratorna3(2).genruntimeconfig.cache
+C:\Users\ilja1\Desktop\Лабораторні\laboratorna3(2)\obj\Debug\net8.0-windows\ref\laboratorna3(2).dll
